@@ -1,0 +1,391 @@
+// .container {
+  // border: 1px solid #e0e0e0;
+  // background-color: #fff;
+  // color: #121212;
+  // border-radius: 12px;
+  // margin-top: -70px;
+  
+//   @media only screen and (max-width: 639px) {
+//     margin-top: 0;
+//   }
+//   .header {
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+//     margin-bottom: 20px;
+//     padding: 20px 20px 0 20px;
+
+//     h2 {
+//       font-weight: 600;
+//       font-size: 26px;
+//       line-height: 27.14px;
+//       letter-spacing: -0.5px;
+//       color: #0c0c0c;
+//     }
+
+//     .dropdown {
+//       padding: 6px 12px;
+//       border-radius: 6px;
+//       border: 1px solid #dcdcdc;
+//       background: #f9f9f9;
+//     }
+//   }
+//   .cards{
+//     border-top: 1px solid #e0e0e0 ;
+//     display: flex;
+//     @media only screen and (max-width: 1100px){
+//       flex-direction: column;
+//     }
+//   }
+//   .card {
+//     border-right: 1px solid #e8e8e8;
+//     padding-top: 16px;
+//     padding: 20px;
+//     .card_head {
+//       display: flex;
+//       gap: 30px;
+//       align-items: center;
+//       @media only screen and (max-width: 800px) {
+//         flex-direction: column;
+//         align-items: start;
+//         gap: 10px;
+//       }
+//       .titleRow {
+//         display: flex;
+//         align-items: center;
+//         gap: 10px;
+//         h3 {
+//           font-weight: 500;
+//           font-size: 22px;
+//           line-height: 100%;
+//           letter-spacing: -3%;
+//           text-transform: capitalize;
+//           color: #2a2a2a;
+//         }
+
+//         .status {
+//           background-color: #ffff;
+//           color: #ca9700;
+//           padding: 4px 10px;
+//           border-radius: 4px;
+//           font-size: 12px;
+//           font-weight: 500;
+//           border: 1px solid #ca9700;
+//         }
+//       }
+//       .progressRow {
+//         display: flex;
+//         flex-direction: column;
+//         width: 300px;
+//         gap: 10px;
+//         margin: 14px 0;
+
+//         label {
+//           font-weight: 400;
+//           font-size: 16px;
+//           line-height: 100%;
+//           letter-spacing: -0.3px;
+
+//           color: #000;
+//         }
+//         .progressBarFlex{
+//           display: flex;
+//           align-items: center;
+//           gap: 10px;
+//         }
+//         .progressBarWrapper {
+//           display: flex;
+//           align-items: center;
+//           background-color: #ebf0ff;
+//           border-radius: 4px;
+//           height: 6px;
+//           width: 180px;
+//           position: relative;
+//         }
+
+//         .progressBar {
+//           background-color: #8ea5e7;
+//           transition: width 2s ease-in-out;
+//           height: 100%;
+//           border-radius: 4px 0 0 4px;
+//         }
+
+//         .progressPercent {
+//           font-weight: 600;
+//           font-size: 13px;
+//           line-height: 16px;
+//           letter-spacing: -3%;
+//           // margin-left: 120px;
+//         }
+//       }
+//     }
+//   }
+  
+  
+ 
+
+//   .infoGrid {
+//     display: grid;
+//     grid-template-columns: 1fr 1fr ;
+//     gap: 10px 10px;
+//     font-size: 14px;
+//     color: #2e2e2e;
+//     margin-top: 20px;
+
+  
+//     @media only screen and (max-width: 1270px) {
+//       grid-template-columns: 1fr;
+//     }
+//     .infoBox {
+//       display: flex;
+//     }
+
+//     p {
+//       font-weight: 400;
+//       font-size: 16px;
+//       line-height: 18.2px;
+//       letter-spacing: 0%;
+//       color: #5c5c5c;
+//       min-width: 130px !important;
+//     }
+
+//     strong {
+//       margin-left: 20px;
+//       font-weight: 400;
+//       font-size: 18px;
+//       line-height: 21.16px;
+//       letter-spacing: -0.3px;
+//       color: #0b0b0b;
+//     }
+//   }
+
+//   .description {
+//     display: flex;
+//     justify-content: end;
+//     margin-top: 10px;
+//     font-size: 14px;
+//     display: flex;
+//     h3 {
+//       font-weight: 400;
+//       font-size: 16px;
+//       line-height: 18.2px;
+//       letter-spacing: 0%;
+//       color: #5c5c5c;
+//       min-width: 130px;
+//     }
+
+//     p {
+//       margin-left: 20px;
+//       font-weight: 400;
+//       font-size: 16px;
+//       line-height: 22.4px;
+//       letter-spacing: 0px;
+//       color: #0b0b0b;
+//     }
+//   }
+// }
+ 
+
+
+.container {
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  color: #121212;
+  border-radius: 12px;
+  margin-top: -70px;
+  margin-top: -60px;
+  padding: 24px;
+
+
+  @media only screen and (max-width: 639px) {
+    margin-top: 0;
+    padding: 16px;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 0;
+
+    h2 {
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 36px;
+      color: #111827;
+      letter-spacing: -0.02em;
+    }
+
+    .dropdown {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      font-size: 14px;
+      min-width: 200px;
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: #9ca3af;
+      }
+    }
+  }
+
+  .cards {
+    display: flex;
+    gap: 24px;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 24px;
+
+    @media only screen and (max-width: 1024px) {
+      flex-direction: column;
+    }
+  }
+
+  .card {
+    flex: 1;
+    padding: 0;
+    border-right: none;
+
+    .cardHeader {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+
+      .titleRow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        h3 {
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 32px;
+          color: #111827;
+          text-transform: capitalize;
+        }
+
+        .status {
+          padding: 6px 12px;
+          border-radius: 6px;
+          font-size: 13px;
+          font-weight: 500;
+          text-transform: capitalize;
+
+          &.active {
+            background-color: #ecfdf5;
+            color: #047857;
+            border: 1px solid #047857;
+          }
+          &.pending {
+            background-color: #fefce8;
+            color: #ca9700;
+            border: 1px solid #ca9700;
+          }
+          &.completed {
+            background-color: #eff6ff;
+            color: #1e40af;
+            border: 1px solid #1e40af;
+          }
+        }
+      }
+
+      .progressRow {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        label {
+          font-weight: 500;
+          font-size: 16px;
+          color: #374151;
+        }
+
+        .progressBarFlex {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+        }
+
+        .progressBarWrapper {
+          flex: 1;
+          background-color: #e5e7eb;
+          border-radius: 6px;
+          height: 8px;
+          overflow: hidden;
+        }
+
+        .progressBar {
+          background-color: #3b82f6;
+          height: 100%;
+          border-radius: 6px;
+          transition: width 0.5s ease-in-out;
+        }
+
+        .progressPercent {
+          font-weight: 600;
+          font-size: 14px;
+          color: #111827;
+        }
+      }
+    }
+
+    .infoGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+
+      .infoBox {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .label {
+        font-weight: 500;
+        font-size: 15px;
+        color: #6b7280;
+        min-width: 120px;
+      }
+
+      .value {
+        font-weight: 500;
+        font-size: 16px;
+        color: #111827;
+        line-height: 24px;
+      }
+    }
+
+    .description {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+
+      h3 {
+        font-weight: 500;
+        font-size: 15px;
+        color: #6b7280;
+        min-width: 120px;
+      }
+
+      p {
+        font-size: 15px;
+        color: #111827;
+        line-height: 24px;
+        flex: 1;
+      }
+    }
+  }
+
+  .dashboard {
+    //  border: 1px solid #e0e0e0;
+    border-radius: 12px;
+
+    @media only screen and (max-width: 1024px) {
+      // padding: 16px;
+    }
+  }
+}

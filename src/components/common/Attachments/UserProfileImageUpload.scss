@@ -1,0 +1,203 @@
+.profile-avatar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem; // Reduced gap for smaller images
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 80px; // Smaller width
+  height: 70px; // Smaller height
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px; // Slightly smaller border-radius for smaller images
+}
+
+.choose-file-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  // transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.7);
+  margin-left: 15px;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px; // Smaller padding
+  cursor: pointer;
+  color: white;
+  font-size: 12px; // Smaller font for button text
+  white-space: nowrap;
+}
+
+.btn-wraper {
+  display: flex;
+  gap: 2px; // Small gap between buttons
+  position: absolute;
+  bottom: 4px; // Adjusted for smaller image
+  left: 34px;
+
+}
+
+.edit-btn {
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  padding: 4px; // Even smaller padding for 50px size
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.profile-avatar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem; // Reduced gap for smaller images
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 70px; // Smaller width
+  height: 70px; // Smaller height
+  // margin-left: 30px;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  margin-left: 30px;
+  object-fit: cover;
+  border-radius: 6px; // Slightly smaller border-radius for smaller images
+}
+
+.choose-file-btn {
+  position: absolute;
+  top: 50%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px; // Smaller padding
+  cursor: pointer;
+  color: white;
+  font-size: 12px; // Smaller font for button text
+  white-space: nowrap;
+}
+
+
+
+.edit-btn {
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  padding: 4px; // Even smaller padding for 50px size
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.remove-btn {
+  background: rgba(255, 0, 0, 0.7);
+  border: none;
+  border-radius: 100px; // Ensure circular shape
+  padding: 4px; // Even smaller padding
+  cursor: pointer;
+  color: white; // Ensure text/icon color contrasts with background
+  display: flex; // Ensure icon is centered
+  align-items: center;
+  justify-content: center;
+  width: 10px; // Fixed width to enforce circular shape
+  height: 10px; // Fixed height to match width
+  box-sizing: content-box;
+}
+.download-btn {
+  background: rgba(0, 128, 0, 0.7); 
+  border: none;
+  border-radius: 50%;
+  padding: 4px; // Match other buttons
+  cursor: pointer;
+  color: white;
+  text-decoration: none; // Ensure no underline
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem; // Slightly smaller gap
+  height: 40px;
+  margin-top: 0.75rem;
+  margin-left: 25px;
+}
+
+
+.remove-btn {
+  padding: 4; // Smaller button size
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px; // Smaller font for buttons
+}
+
+.change-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 12px;
+  margin-left: 5px;
+  border-radius: 10px;
+  
+}
+
+.remove-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.progress-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin-left: 30px;
+  width: 70px; // Match smaller image size
+  height: 70px;
+}
+
+.progress-ring-bg {
+  fill: none;
+  stroke: #e0e0e0;
+  cx: 35; // Adjusted for 70px size
+  cy: 35;
+  r: 32; // Adjusted radius (70/2 - strokeWidth)
+  stroke-width: 6;
+}
+
+.progress-ring-bar {
+  fill: none;
+  stroke: #007bff;
+  cx: 35;
+  cy: 35;
+  r: 32; // Adjusted radius
+  stroke-width: 6; // Reduced stroke width for smaller size
+  stroke-dasharray: 201.06; // 2 * PI * 32 (2 * 3.1416 * 32)
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+.progress-text {
+  font-size: 14px; // Smaller font size for progress text
+  fill: #333;
+  x: 50%;
+  y: 50%;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}

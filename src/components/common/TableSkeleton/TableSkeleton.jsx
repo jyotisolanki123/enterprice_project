@@ -1,0 +1,63 @@
+"use client";
+import React from "react";
+
+const TableSkeleton = ({ rows, columns }) => {
+    return (
+        <div className="w-full overflow-x-auto">
+            <table className="w-full border-collapse">
+                <thead>
+                    <tr>
+                        {Array.from({ length: columns }).map((_, index) => (
+                            <th key={index} className="p-3">
+                                <div className="h-5 bg-gray-300 rounded w-24 animate-pulse"></div>
+                            </th>
+                        ))}
+                    </tr>
+                </thead>
+                <tbody>
+                    {Array.from({ length: rows }).map((_, rowIndex) => (
+                        <tr key={rowIndex} className="border-t">
+                            {Array.from({ length: columns }).map((_, colIndex) => (
+                                <td key={colIndex} className="p-3">
+                                    <div className="h-5 bg-gray-200 rounded w-full animate-pulse"></div>
+                                </td>
+                            ))}
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    );
+};
+
+export default TableSkeleton;
+
+
+export const TableSkeleton2 = ({ rows = 5, columns = 1 }) => {
+    return (
+        <div className="w-full overflow-x-auto">
+            <table className="w-full border-collapse">
+                <thead>
+                    <tr>
+                        {Array.from({ length: columns }).map((_, index) => (
+                            <th key={index} className="p-3">
+                                <div className="h-2 bg-gray-300 rounded w-24 animate-pulse"></div>
+                            </th>
+                        ))}
+                    </tr>
+                </thead>
+                <tbody>
+                    {Array.from({ length: rows }).map((_, rowIndex) => (
+                        <tr key={rowIndex} className="border-t">
+                            {Array.from({ length: columns }).map((_, colIndex) => (
+                                <td key={colIndex} className="p-3">
+                                    <div className="h-2 bg-gray-200 rounded w-full animate-pulse"></div>
+                                </td>
+                            ))}
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    );
+};
